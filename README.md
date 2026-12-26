@@ -3,7 +3,7 @@ Universal rich-content copying with high-resolution images, layout preservation 
 <p align="center">
   <a href="https://chromewebstore.google.com/detail/chatrelay-%E2%80%94-copy-exact/hgmaieepjmmcekbmpgffhifniginbiba"><img src="CR.jpg" alt="Visit the Google App website"></a>
 </p>
-## Download
+## <p align="center">** Download **</p>
 <br><br
 
 <p align="center">
