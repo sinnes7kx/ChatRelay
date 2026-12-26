@@ -1,5 +1,5 @@
 <p align="center">
-# ChatRelay
+<b>ChatRelay</b> <br>
 Universal rich-content copying with high-resolution images, layout preservation and smart PDF export.</p>
 <br>
 <p align="center">
