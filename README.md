@@ -1,7 +1,7 @@
 # ChatRelay
 Universal rich-content copying with high-resolution images, layout preservation and smart PDF export.
 
-<h1 style="font-weight=450">[CHATRELAY - DOWNLOAD](https://chromewebstore.google.com/detail/chatrelay-%E2%80%94-copy-exact/hgmaieepjmmcekbmpgffhifniginbiba)</h1>
+<h1">[CHATRELAY - DOWNLOAD](https://chromewebstore.google.com/detail/chatrelay-%E2%80%94-copy-exact/hgmaieepjmmcekbmpgffhifniginbiba)</h1>
 
 <p align="center">
 <img src="https://lh3.googleusercontent.com/vH8-voU-l82UGfKK5flYZ98i0OXpeJTZmDLLH_2HHiRmbMZqDoaB-4wioVCVlJl9ICJmZO4yXJsLbJKoCfruj1d2=s1600-w1600-h1000" width="100%" alt="">
