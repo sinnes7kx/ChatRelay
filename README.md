@@ -1,5 +1,5 @@
 <p align="center">
-<a scale="125%">ChatRelay</a> <br>
+<a font-size="125%">ChatRelay</a> <br>
  <br>
 Universal rich-content copying with high-resolution images, layout preservation and smart PDF export.</p>
 <br>
